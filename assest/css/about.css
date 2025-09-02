@@ -1,0 +1,565 @@
+*{
+    margin: 0%;
+}
+.header{
+    height: 50vh;
+    background-image: linear-gradient(rgb(0 0 0/0.1),rgb(0 0 0/0.1)) , url('https://www.engage.veented.com/fitness/wp-content/uploads/sites/5/2017/04/shutterstock_149964086.jpg');
+    background-position: top;
+    background-size: cover;
+}
+.navbar {
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 50px;
+    padding-right: 50px;
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+    width: 90%;
+    z-index: 3;
+}
+
+.navbar-img img {
+    width: 170px;
+    margin-top: 20px;
+}
+
+.navbar-a a {
+    text-decoration: none;
+    font-size: 14px;
+    margin-inline: 10px;
+    color: #FFFFFF;
+    margin-top: 20px;
+}
+
+.navbar-a a:hover {
+    color: #ec1915;
+
+}
+
+.a-join {
+
+    padding: 12px;
+    background-color: #FFFFFF;
+    border-radius: 5px;
+}
+
+.a-join:hover {
+    background-color: #ec1915;
+    color: #FFFFFF;
+    transform: scale(1.1);
+    transition: all 0.5s;
+}
+.header-title{
+    width: 100%;
+    height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+.home-about{
+    display: flex;
+    justify-content: center;
+}
+.header-title h1{
+    font-size: 62px;
+    color: #FFFFFF;
+    margin-bottom: 20px;
+}
+.home-about a{
+    font-size: 15px;
+    font-weight: lighter;
+    text-decoration: none;
+    margin-inline: 5px;
+    color: rgba(255, 255, 255,0.5);
+}
+.home-about p{
+    font-size: 15px;
+    color: #FFFFFF;
+    margin-inline: 5px;
+}
+.home-about a:hover{
+    color: #ec1915;
+}
+/*start section our story*/
+.our-story{
+    height: 75vh;
+    background-color: #161616;
+}
+.container-story{
+    padding-left:46px ;
+    padding-right:46px;
+    padding-bottom:80px ;
+    padding-top: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.img-box{
+    width: 40%;
+    height: 400px;
+}
+.img-box img{
+    width: 90%;
+    height: 400px;
+    border-radius: 15px;
+    
+}
+.para-box{
+    width: 40%;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-variation-settings:"wdth" 100;
+}
+.para-box h2{
+    font-size:28px ;
+    color:#FFFFFF ;
+    margin-bottom:30px;
+}
+.para-box p{
+    font-size: 16px;
+    color: #999999;
+    margin-bottom: 20px;
+}
+/*start section our goal*/
+.our-goal{
+    height: 75vh;
+    background-color: #1d1d1d;
+}
+.container-goal{
+    padding-left:46px ;
+    padding-right:46px;
+    padding-bottom:80px ;
+    padding-top: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.img-goal{
+    width: 40%;
+    height: 400px;
+    padding-left: 40px;
+}
+.img-goal img{
+    width: 90%;
+    height: 400px;
+    border-radius: 15px;
+    
+}
+.para-goal{
+    width: 40%;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-variation-settings:"wdth" 100;
+}
+.para-goal h2{
+    font-size:28px ;
+    color:#FFFFFF ;
+    margin-bottom:30px;
+}
+.para-goal p{
+    font-size: 16px;
+    color: #999999;
+    margin-bottom: 20px;
+}
+/*START SECTION OUR TEAM*/
+.our-team{
+    height: 180vh;
+    background-color: #161616;
+}
+.team-title {
+    width: 100%;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.team-title i {
+    font-size: 40px;
+    color: #ec1915;
+    margin-bottom: 10px;
+
+}
+
+.team-title h3 {
+    font-size: 30px;
+    color: #FFFFFF;
+    margin-bottom: 15px;
+}
+
+.team-title p {
+    font-size: 17px;
+    color: #888888;
+}
+.team-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-left: 100px;
+    padding-right: 100px;
+    margin-top: 30px;
+}
+
+.team-box {
+    width: 25%;
+    height: 500px;
+    background-color: rgba(56, 53, 53, 0.5);
+}
+
+.team-box img {
+    height: 300px;
+    width: 100%;
+}
+
+.box-title {
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.box-title h4 {
+    color: #FFFFFF;
+    font-size: 22px;
+    margin-bottom: 3px;
+    margin-left: 20px;
+}
+
+.box-title p {
+    color: #999999;
+    font-size: 14px;
+}
+
+.ii {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: right;
+}
+
+.box-title i {
+    background: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid #999999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-inline: 7px;
+    color: #FFFFFF;
+
+}
+
+.box-title i:hover {
+    color: #FFFFFF;
+    background-color: cyan;
+}
+
+.team-para {
+    font-size: 14px;
+    color: #999999;
+    margin-top: 10px;
+    margin-left: 19px;
+}
+/*START SECTION FEATURES*/
+.Features{
+    height: 100vh;
+    background-color: #1d1d1d;
+}
+.Features-title{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-variation-settings:"wdth" 100;
+}
+.Features-title i{
+    font-size: 40px;
+    color: #ec1915;
+    margin-bottom: 15px;
+    margin-top: 40px;
+
+}
+.Features-title h4{
+    font-size: 32px;
+    color: #FFFFFF;
+    margin-bottom: 8px;
+}
+.Features-title p{
+    font-size: 16px;
+    color: #999999;
+
+}
+.container-features{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-top: 50px;
+}
+.box-features{
+    width: 30%;
+    height: 230px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.box-features h5{
+    font-size: 28px;
+    color: #FFFFFF;
+    margin-bottom: 25px;
+}
+.box-features p{
+    font-size: 18px;
+    color: #999999;
+    margin-top: 10px;
+}
+/*start section gallery*/
+.gallery{
+    height: 150vh;
+    background-color: #161616;
+}
+.gallery-title{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-variation-settings:"wdth" 100;
+}
+.gallery-title i{
+    font-size: 40px;
+    color: #ec1915;
+    margin-bottom: 15px;
+    margin-top: 40px;
+
+}
+.gallery-title h4{
+    font-size: 32px;
+    color: #FFFFFF;
+    margin-bottom: 8px;
+}
+.gallery-title p{
+    font-size: 16px;
+    color: #999999;
+
+}
+.container-gallery1{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-top: 40px;
+}
+.container-gallery2{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-top: 10px;
+}
+.box-gallery{
+    width: 27%;
+    height: 400px;
+    overflow: hidden;
+}
+.box-gallery img{
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+    
+}
+.box-gallery img:hover{
+    transform: scale(1.2);
+    cursor: pointer;
+}
+.feeling {
+    height: 50vh;
+    background-image: linear-gradient(rgb(0 0 0/0.6), rgb(0 0 0/0.6)), url('https://www.engage.veented.com/fitness/wp-content/uploads/sites/5/2017/04/shutterstock_311105993.jpg?id=228');
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+.feeling h2 {
+    font-size: 36px;
+    color: #FFFFFF;
+    margin-bottom: 15px;
+}
+
+.feeling p {
+    font-size: 16px;
+    color: #ffffffa2;
+    font-weight: lighter;
+    margin-bottom: 10px;
+}
+
+.feeling button {
+    padding: 20px;
+    background-color: #ec1915;
+    color: #FFFFFF;
+    border-radius: 5px;
+    border: 1px solid #ec1915;
+    font-size: 14px;
+    margin-top: 20px;
+
+}
+
+.footer-1 {
+    height: 60vh;
+    background-color: rgb(21, 21, 20);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.box-footer {
+    width: 24%;
+    height: 300px;
+    font-family: "Alegreya", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+
+}
+
+.box-footer h3 {
+    padding-left: 30px;
+    margin-bottom: 25px;
+    color: #ffffff;
+    font-size: 20px;
+}
+
+.box-footer p {
+    padding-left: 30px;
+    margin-bottom: 20px;
+    color: #969696;
+    font-size: 18px;
+}
+
+.box4 {
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.footer-list {
+    display: flex;
+
+}
+
+.footer-list i {
+    padding-left: 30px;
+    margin-inline: 10px;
+    margin-bottom: 35px;
+    width: 30px;
+    color: #969696;
+}
+
+.footer-list a {
+    text-decoration: none;
+    color: #969696;
+    font-size: 18px;
+}
+
+.footer2 {
+    height: 40vh;
+    background-color: #121212;
+}
+
+.img-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.copyright {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    font-size: 15px;
+    color: #777777;
+    font-family: "Alegreya", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.link-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.link-footer i {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    color: #777777;
+    background-color: #484540;
+    margin-inline: 5px;
+    font-size: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.link-footer a {
+    text-decoration: none;
+}
+
+.link-footer i:hover {
+    color: white;
+    background-color: rgb(0, 100, 255);
+}

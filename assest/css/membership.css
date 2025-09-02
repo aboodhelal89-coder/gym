@@ -1,0 +1,418 @@
+*{
+    margin: 0%;
+}
+.header{
+    height: 40vh;
+    background-image: linear-gradient(rgb(0 0 0/0.4),rgb(0 0 0/0.4)) , url('https://www.engage.veented.com/fitness/wp-content/uploads/sites/5/2017/04/full-1.jpg');
+    background-position: top;
+    background-size: cover;
+}
+.navbar {
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 50px;
+    padding-right: 50px;
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+    width: 90%;
+    z-index: 3;
+}
+
+.navbar-img img {
+    width: 170px;
+    margin-top: 20px;
+}
+
+.navbar-a a {
+    text-decoration: none;
+    font-size: 14px;
+    margin-inline: 10px;
+    color: #FFFFFF;
+    margin-top: 20px;
+}
+
+.navbar-a a:hover {
+    color: #ec1915;
+
+}
+
+.a-join {
+
+    padding: 12px;
+    background-color: #FFFFFF;
+    border-radius: 5px;
+}
+
+.a-join:hover {
+    background-color: #ec1915;
+    color: #FFFFFF;
+    transform: scale(1.1);
+    transition: all 0.5s;
+}
+.header-title{
+    width: 100%;
+    height: 40vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+}
+.header-title h1{
+    color: #FFFFFF;
+    font-size: 62px;
+    margin-bottom: 15px;
+}
+.header-title p{
+    color: #FFFFFF;
+    font-size: 18px;
+}
+.iqon{
+    height: 50vh;
+    background-color: rgb(22, 22, 22);
+}
+.container-iqon{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    text-align: center;
+    padding-left: 56px;
+    padding-right: 56px;
+    padding-bottom: 40px;
+    padding-top: 70px;
+}
+.box-iqon{
+    width: 23%;
+    height: 200px;
+}
+
+.box-iqon i{
+    font-size: 45px;
+    color: #ec1915;
+    margin-bottom: 25px;
+}
+.box-iqon h2{
+    font-size: 17px;
+    color: #FFFFFF;
+    margin-bottom: 11px;
+}
+.box-iqon p{
+    font-size: 15px;
+    color: #888888;
+}
+/*start section pricing*/
+.pricing{
+    height: 100vh;
+    background-color: rgb(29, 29, 29);
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+}
+.pricing-title{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top: 80px;
+}
+.pricing-title h3{
+    font-size: 30px;
+    color: #FFFFFF;
+    margin-bottom: 20px;
+}
+.pricing-title p{
+    font-size: 17px;
+    color: #888888
+}
+.container-pricing{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-left: 150px;
+    padding-right: 150px;
+    padding-top: 70px;
+    padding-bottom: 50px;
+}
+.box-pricing{
+    width: 30%;
+    height: 450px;
+    background-color: rgb(35, 34, 34);
+}
+.title-box1{
+    width: 100%;
+    height: 50%;
+    
+   display: flex;
+   justify-content: center;
+   align-items: center;
+    text-align: center;
+}
+.title-box1 h4{
+    font-size: 25px;
+    color: #FFFFFF;
+}
+.title-box1 h3{
+    font-size: 60px;
+    color: #FFFFFF;
+    padding: 20px;
+}
+.title-box1 p{
+    font-size: 15px;
+    color: #888888;
+}
+.para-box1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    height: 50%;
+}
+.para-box1 p{
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #888888;
+}
+.para-box1 button{
+    padding: 15px;
+    background-color: #FFFFFF;
+    color: rgb(22, 22, 22);
+    border-radius: 5px;
+    border: 1px solid rgb(22, 22, 22);
+    font-size: 17px;
+}
+.title-box2{
+    width: 100%;
+    height: 50%;
+    background-color: #e02320;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+    text-align: center;
+}
+.title-box2 h4{
+    font-size: 25px;
+    color: #FFFFFF;
+}
+.title-box2 h3{
+    font-size: 60px;
+    color: #FFFFFF;
+    padding: 20px;
+}
+.title-box2 p{
+    font-size: 15px;
+    color: #888888;
+}
+.para-box2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    height: 50%;
+}
+.para-box2 p{
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #888888;
+}
+.para-box2 button{
+    padding: 15px;
+    background-color: #e02320;
+    color: #FFFFFF;
+    border-radius: 5px;
+    border: 1px solid rgb(22, 22, 22);
+    font-size: 17px;
+}
+.box-pricing button:hover{
+    background-color: rgb(22, 22, 22);
+    color: #FFFFFF;
+    cursor: pointer;
+    transform: scale(1.0);
+    transition: all 0.5s;
+}
+.join{
+    height: 60vh;
+    background-color:#161616 ;
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+}
+.title-join{
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 80px;
+    padding-right: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.title-join h5{
+    font-size: 32px;
+    color: #FFFFFF;
+    margin-bottom: 15px;
+}
+.title-join p{
+    font-size: 15px;
+    color: #999999;
+}
+.form-join{
+   
+    display: inline-block;
+    text-align: center;
+    width:100%;
+    
+}
+.input{
+    width: 40%;
+    height: 50px;
+    margin-bottom: 10px;
+    background: none;
+    color: #999999;
+    border: 3px solid #FFFFFF;
+    font-size: 15px;
+}
+.submit{
+    width: 8%;
+    padding: 10px;
+    font-size: 16px;
+    background-color: #e02320;
+    color: #FFFFFF;
+    border-radius: 5px;
+    border: 1px solid #e02320;
+}
+.submit:hover{
+    background-color: #302f2f;
+    color: #888888;
+    border: none;
+    transform: scale(1.1);
+    cursor: pointer;
+    transition: all 0.5s;
+}
+ .footer-1 {
+    height: 60vh;
+    background-color: rgb(21, 21, 20);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.box-footer {
+    width: 24%;
+    height: 300px;
+    font-family: "Alegreya", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+
+}
+
+.box-footer h3 {
+    padding-left: 30px;
+    margin-bottom: 25px;
+    color: #ffffff;
+    font-size: 20px;
+}
+
+.box-footer p {
+    padding-left: 30px;
+    margin-bottom: 20px;
+    color: #969696;
+    font-size: 18px;
+}
+
+.box4 {
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.footer-list {
+    display: flex;
+
+}
+
+.footer-list i {
+    padding-left: 30px;
+    margin-inline: 10px;
+    margin-bottom: 35px;
+    width: 30px;
+    color: #969696;
+}
+
+.footer-list a {
+    text-decoration: none;
+    color: #969696;
+    font-size: 18px;
+}
+
+.footer2 {
+    height: 40vh;
+    background-color: #121212;
+}
+
+.img-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.copyright {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    font-size: 15px;
+    color: #777777;
+    font-family: "Alegreya", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.link-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.link-footer i {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    color: #777777;
+    background-color: #484540;
+    margin-inline: 5px;
+    font-size: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.link-footer a {
+    text-decoration: none;
+}
+
+.link-footer i:hover {
+    color: white;
+    background-color: rgb(0, 100, 255);
+}
